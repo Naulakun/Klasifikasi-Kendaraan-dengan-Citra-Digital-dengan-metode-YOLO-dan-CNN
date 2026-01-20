@@ -2,6 +2,8 @@ nyalakan jupiter lab
 buka file "REAL-TIME WEBCAM DETECTION"
 Selamat mencoba
 
+Salam Hangat dari Mas Ayip
+
 
 
 
